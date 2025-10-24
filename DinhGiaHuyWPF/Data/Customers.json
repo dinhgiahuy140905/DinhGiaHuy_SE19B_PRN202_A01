@@ -1,0 +1,16 @@
+﻿[
+  {
+    "CustomerID": 1,
+    "CustomerFullName": "Nguyen Van A",
+    "EmailAddress": "a@gmail.com",
+    "Password": "123",
+    "Telephone": "0901111111"
+  },
+  {
+    "CustomerID": 2,
+    "CustomerFullName": "Tran Thi B",
+    "EmailAddress": "b@gmail.com",
+    "Password": "123",
+    "Telephone": "0902222222"
+  }
+]

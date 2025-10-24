@@ -1,0 +1,18 @@
+﻿[
+  {
+    "BookingID": 1,
+    "RoomID": 1,
+    "CustomerID": 1,
+    "StartDate": "2025-09-20",
+    "EndDate": "2025-09-22",
+    "TotalAmount": 1600000
+  },
+  {
+    "BookingID": 2,
+    "RoomID": 2,
+    "CustomerID": 2,
+    "StartDate": "2025-09-25",
+    "EndDate": "2025-09-28",
+    "TotalAmount": 4500000
+  }
+]

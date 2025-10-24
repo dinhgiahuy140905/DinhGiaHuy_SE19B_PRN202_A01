@@ -1,0 +1,20 @@
+﻿[
+  {
+    "RoomID": 1,
+    "RoomNumber": "A101",
+    "RoomDescription": "Deluxe Room",
+    "RoomMaxCapacity": 2,
+    "RoomPricePerDate": 800000,
+    "RoomTypeID": 1,
+    "RoomStatus": 1
+  },
+  {
+    "RoomID": 2,
+    "RoomNumber": "B202",
+    "RoomDescription": "VIP Room",
+    "RoomMaxCapacity": 4,
+    "RoomPricePerDate": 1500000,
+    "RoomTypeID": 2,
+    "RoomStatus": 1
+  }
+]
